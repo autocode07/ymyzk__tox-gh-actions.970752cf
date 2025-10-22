@@ -1,0 +1,16 @@
+.eggs
+.cache
+.python-version
+.idea
+*.pyc
+*.dist-info
+.coverage
+coverage.xml
+*.egg-info
+/.tox
+/dist
+/.*_cache
+/pip-wheel-metadata
+/src/tox_gh_actions/version.py
+/tests/integration/out/
+/build
