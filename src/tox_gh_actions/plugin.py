@@ -85,11 +85,6 @@ def get_factors(gh_actions_config, versions):
     # type: (Dict[str, Dict[str, Any]], Iterable[str]) -> List[str]
     """Get a list of factors"""
     factors = []  # type: List[List[str]]
-    for version in versions:
-        if version in gh_actions_config["python"]:
-            verbosity2("got factors for Python version: {}".format(version))
-            factors.append(gh_actions_config["python"][version])
-            break  # Shouldn't check remaining versions
     for env, env_config in gh_actions_config.get("env", {}).items():
         if env in os.environ:
             env_value = os.environ[env]
