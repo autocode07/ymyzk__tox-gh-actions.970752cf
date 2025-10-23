@@ -143,11 +143,10 @@ def get_python_version_keys():
         return [major_minor_version, major_version]
 
 
+import os
+
 def is_running_on_actions():
-    # type: () -> bool
     """Returns True when running on GitHub Actions"""
-    # See the following document on which environ to use for this purpose.
-    # https://docs.github.com/en/free-pro-team@latest/actions/reference/environment-variables#default-environment-variables
     return os.environ.get("GITHUB_ACTIONS") == "true"
 
 
