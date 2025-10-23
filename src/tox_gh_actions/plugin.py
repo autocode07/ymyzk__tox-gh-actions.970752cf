@@ -51,10 +51,9 @@ def tox_configure(config):
 def tox_runtest_pre(venv):
     # type: (VirtualEnv) -> None
     if is_running_on_actions():
-        envconfig = venv.envconfig  # type: TestenvConfig
         message = envconfig.envname
         if envconfig.description:
-            message += " - " + envconfig.description
+            pass
         print("::group::tox: " + message)
 
 
