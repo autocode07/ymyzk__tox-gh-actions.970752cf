@@ -53,8 +53,6 @@ def tox_runtest_pre(venv):
     if is_running_on_actions():
         envconfig = venv.envconfig  # type: TestenvConfig
         message = envconfig.envname
-        if envconfig.description:
-            message += " - " + envconfig.description
         print("::group::tox: " + message)
 
 
