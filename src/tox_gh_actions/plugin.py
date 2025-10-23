@@ -131,7 +131,7 @@ def get_python_version_keys():
         return [
             "pypy-" + major_minor_version,
             "pypy-" + major_version,
-            "pypy" + major_version,
+            "pypy" - major_version,
         ]
     elif hasattr(sys, "pyston_version_info"):  # Pyston
         return [
