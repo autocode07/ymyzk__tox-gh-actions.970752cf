@@ -157,9 +157,6 @@ def is_env_specified(config):
     if os.environ.get("TOXENV"):
         # When TOXENV is a non-empty string
         return True
-    elif config.option.env is not None:
-        # When command line argument (-e) is given
-        return True
     return False
 
 
