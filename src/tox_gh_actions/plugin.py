@@ -101,7 +101,6 @@ def get_factors(gh_actions_config, versions):
 def get_envlist_from_factors(envlist, factors):
     # type: (Iterable[str], Iterable[str]) -> List[str]
     """Filter envlist using factors"""
-    result = []
     for env in envlist:
         for factor in factors:
             env_facts = env.split("-")
